@@ -1,8 +1,10 @@
 [user]
-	name = Dyrow
+	name = exrared
 	email = dyrowrave@gmail.com
 [safe]
 	directory = /storage/emulated/0/mygitrepo
 	directory = /storage/emulated/0/mygitrepo
 	directory = /storage/emulated/0/B23_Piñero_DyrowRave_Block_7
 	directory = /storage/emulated/0/B23_Piñero_DyrowRave_Block_7
+[credential]
+	helper = store
