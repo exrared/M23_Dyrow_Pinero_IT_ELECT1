@@ -1,24 +1,18 @@
-// App.js
 import React from 'react';
-import { SafeAreaView, StyleSheet } from 'react-native';
-import CounterApp from './CounterApp'; // Adjust the path as needed
-import ColorChangerApp from './ColorChangerApp';
+import ChatBot from './ChatBot';
+import CommentSection from './CommentSection';
+import CounterApp from './CounterApp';
 
-const App = () => {
+function App() {
   return (
-    <SafeAreaView style={styles.container}>
-      <CounterApp />
-      <ColorChangerApp />
+    <> 
+    <CommentSection />
+    <ChatBot />
+    <CounterApp />
+    </>
       
-    </SafeAreaView>
+    
   );
-};
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-  },
-});
+}
 
 export default App;
